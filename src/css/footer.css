@@ -1,0 +1,46 @@
+footer {
+    background: var(--gradient-blue-pink);
+    padding: var(--variable-padding-1rem);
+    width: 100%;
+}
+
+footer .content {
+    background: url('./../assets/images/noise_dark.png') repeat repeat, var(--gradient-black-black);
+    font-size: clamp(0.8rem, 3vw, 1.2rem);
+    padding: var(--variable-padding-3rem);
+    color: var(--color-clear-white);
+    flex-direction: column;
+    border-radius: 5px;
+    display: flex;
+    height: 100%;
+    width: 100%;
+}
+
+footer svg {
+    margin-bottom: var(--variable-padding-15rem);
+    width: 60px;
+}
+
+footer a {
+    color: var(--color-clear-white);
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer a.highlight {
+    font-weight: 600;
+    font-size: clamp(1rem, 5vw, 2.8rem);
+}
+
+footer .content>div {
+    gap: clamp(5px, 5vw, 3rem);
+    margin-top: 5rem;
+    display: flex;
+}
+
+footer small {
+    font-size: clamp(0.8rem, 3vw, 1rem);
+}

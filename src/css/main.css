@@ -1,0 +1,14 @@
+/* Fix aspect ration issue from 11ty image shortcut */
+img {
+    height: auto;
+}
+
+body {
+    background: var(--gradient-white-white), var(--gradient-blue-pink);
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+    @view-transition {
+        navigation: auto;
+    }
+}

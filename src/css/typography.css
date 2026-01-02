@@ -1,0 +1,60 @@
+@font-face {
+    src: url('/assets/fonts/Poppins-Regular.ttf');
+    font-family: 'Poppins';
+    font-weight: normal;
+    font-display: swap;
+}
+
+@font-face {
+    src: url('/assets/fonts/Poppins-SemiBold.ttf');
+    font-family: 'Poppins';
+    font-display: swap;
+    font-weight: 600;
+}
+
+/* While Poppins is loading, uses this for reduced CLS */
+/* https://github.com/khempenius/font-fallbacks-dataset */
+@font-face {
+    font-family: 'Poppins Fallback';
+    src: local('Arial');
+    ascent-override: 105%;
+    descent-override: 35%;
+    line-gap-override: 10%;
+}
+
+html {
+    -webkit-font-smoothing: antialiased;
+    font-family: 'Poppins', 'Poppins Fallback', sans-serif;
+    color: var(--gunmetal);
+    font-weight: normal;
+    line-height: 1.5;
+    font-size: 16px;
+}
+
+/* h1,
+h2,
+h3,
+p,
+a,
+span {
+    color: var(--text-color);
+}
+
+h2 {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    margin-bottom: 3rem;
+}
+
+h3 {
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+    margin-bottom: 1rem;
+}
+
+.text-gradient {
+    -webkit-text-fill-color: transparent;
+    background: linear-gradient(45deg,
+            var(--yale-blue),
+            var(--paradise-pink));
+    -webkit-background-clip: text;
+    background-clip: text;
+} */
