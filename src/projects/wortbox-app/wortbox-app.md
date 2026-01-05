@@ -2,6 +2,8 @@
 title: Wortbox App
 layout: project.njk
 tags: projects
+nextLink: q-tax
+nextName: Buchhaltung leicht gemacht 
 tech:
     - Vue.js
     - Desktop App
