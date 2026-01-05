@@ -7,7 +7,6 @@
     --variable-padding-15rem: clamp(150px, 12vw, 15rem);
 }
 
-header,
 section {
     padding: var(--variable-padding-5rem) var(--variable-padding-2rem);
     max-width: 1500px;
@@ -15,42 +14,8 @@ section {
 }
 
 main {
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-}
-
-div.row-container {
-    gap: var(--variable-padding-5rem);
-    flex-direction: column;
-    display: flex;
-}
-
-div.row {
-    gap: var(--variable-padding-2rem);
     container-type: inline-size;
-    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
     display: flex;
-    width: 100%;
-}
-
-div.row>div.column:only-child {
-    min-width: 100%;
-    width: 100%;
-}
-
-div.row>div.column:not(:only-child) {
-    min-width: calc(50% - var(--variable-padding-2rem) / 2);
-    width: calc(50% - var(--variable-padding-2rem) / 2);
-}
-
-@container (width < 700px) {
-    div.row>div.column:not(:only-child) {
-        min-width: 100%;
-        width: 100%;
-    }
-}
-
-div.column img {
-    border-radius: 1rem;
 }

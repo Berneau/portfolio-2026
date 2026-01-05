@@ -1,7 +1,32 @@
 ---
-title: Portfolio | bernhard
+title: Bernhard Steger • Web-Entwickler
 layout: base.njk
 ---
 
-<h1>Hello</h1>
-<a href="/projects/wortbox">Wortbox</a>
+{# Hero #}
+<section id="hero">
+
+</section>
+
+{# About #}
+<section id="about">
+    <h2>Bernhard Steger, ein Webentwickler</h2>
+
+</section>
+
+{# Offer #}
+<section id="services">
+    <h2>Meine Leistungen</h2>
+</section>
+
+{# Projects #}
+<section id="projects">
+    <h2>Meine Pojekte</h2>
+    {%- for project in collections.projects -%}
+    <div class="card">
+        <span>
+            {{ project.data.title }}
+        </span>
+    </div>
+    {%- endfor -%}
+</section>

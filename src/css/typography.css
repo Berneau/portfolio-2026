@@ -22,13 +22,13 @@
     line-gap-override: 10%;
 }
 
-html {
+body {
     -webkit-font-smoothing: antialiased;
     font-family: 'Poppins', 'Poppins Fallback', sans-serif;
-    color: var(--gunmetal);
     font-weight: normal;
     line-height: 1.5;
     font-size: 16px;
+    color: var(--color-gun-metal);
 }
 
 /* h1,

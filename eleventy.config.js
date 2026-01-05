@@ -10,6 +10,11 @@ export default function (eleventyConfig) {
   // Copy assets
   eleventyConfig.addPassthroughCopy("./src/assets");
 
+  // Copy favicon & manifest
+  eleventyConfig.addPassthroughCopy("./src/favicon.ico");
+  eleventyConfig.addPassthroughCopy("./src/favicon.svg");
+  eleventyConfig.addPassthroughCopy("./src/manifest.json");
+
   // Shortcodes for multi-column layout
   eleventyConfig.addShortcode('startrow', () => '<div class="row"><div class="column">');
   eleventyConfig.addShortcode('secondcolumn', () => '</div><div class="column">');

@@ -1,0 +1,29 @@
+section.project-heading {
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    gap: 1rem;
+}
+
+section.project-heading h1 {
+    font-size: clamp(1rem, 8vw, 3rem);
+    margin-right: 3rem;
+}
+
+section.project-heading ul {
+    display: flex;
+    gap: 1rem;
+}
+
+section.project-heading ul li {
+    background-color: var(--color-clear-white);
+    max-height: min-content;
+    border-radius: 5px;
+    padding: 5px 10px;
+}
+
+@container (width < 700px) {
+    section.project-heading {
+        flex-wrap: wrap;
+    }
+}

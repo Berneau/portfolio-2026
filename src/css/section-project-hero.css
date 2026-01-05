@@ -1,0 +1,13 @@
+section.project-hero {
+    padding: var(--variable-padding-1rem);
+    background: var(--gradient-blue-pink);
+    max-width: 100%;
+    height: 60vh;
+    /* TODO: check if works on mobile */
+}
+
+section.project-hero .content {
+    border-radius: 5px;
+    height: 100%;
+    width: 100%;
+}

@@ -2,6 +2,10 @@
 title: Wortbox App
 layout: project.njk
 tags: projects
+tech:
+    - Vue.js
+    - Desktop App
+    - UI/UX
 ---
 
 {% startrow %}

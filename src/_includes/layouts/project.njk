@@ -1,15 +1,26 @@
 ---
 layout: base.njk
 ---
-<header>
+
+<section class="project-hero">
+    <div class="content">
+
+    </div>
+</section>
+
+<section class="project-heading">
     <h1>{{ title }}</h1>
     <ul>
-        <li>Tags...</li>
+        {%- for tech in tech -%}
+        <li>{{ tech }}</li>
+        {%- endfor -%}
     </ul>
-</header>
+</section>
 
-<section>
+<section class="project-body">
     <div class="row-container">
         {{ content | safe }}
     </div>
 </section>
+
+<section class="project-next"></section>
