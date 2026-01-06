@@ -1,3 +1,25 @@
+:root {
+    --variable-padding-1rem: clamp(5px, 1.25vw, 1rem);
+    --variable-padding-2rem: clamp(10px, 1.75vw, 2rem);
+    --variable-padding-3rem: clamp(15px, 3.75vw, 3rem);
+    --variable-padding-4rem: clamp(20px, 5vw, 4rem);
+    --variable-padding-5rem: clamp(25px, 6.5vw, 5rem);
+    --variable-padding-15rem: clamp(150px, 12vw, 15rem);
+}
+
+section {
+    padding: var(--variable-padding-5rem) var(--variable-padding-2rem);
+    max-width: 1500px;
+    width: 100%;
+}
+
+main {
+    container-type: inline-size;
+    flex-direction: column;
+    align-items: center;
+    display: flex;
+}
+
 /* Fix aspect ration issue from 11ty image shortcut */
 img {
     height: auto;

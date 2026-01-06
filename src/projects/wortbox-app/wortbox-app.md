@@ -1,5 +1,6 @@
 ---
 title: Wortbox App
+slug: wortbox-app
 layout: project.njk
 tags: projects
 nextLink: q-tax

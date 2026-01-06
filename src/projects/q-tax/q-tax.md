@@ -1,9 +1,14 @@
 ---
 title: Q-Tax
+slug: q-tax
 layout: project.njk
 tags: projects
 nextLink: wortbox-app
-nextName: Legasthenie 
+nextName: Legasthenie
+tech:
+    - UI/UX
+    - Angular
+    - Material Design
 ---
 
 {% startrow %}
