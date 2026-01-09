@@ -13,7 +13,7 @@ tech:
 
 {% startrow %}
 
-### Outline
+## Outline
 
 {% secondcolumn %}
 
@@ -25,11 +25,11 @@ Voluptate culpa consectetur voluptate ea nostrud consequat dolore. Laboris labor
 
 {% startrow %}
 
-<img src="./home.jpeg" alt="home">
+{% image "./src/projects/wortbox-app/home.jpeg" "home" %}
 
 {% secondcolumn %}
 
-<img src="./illustration.jpeg" alt="illustration">
+{% image "./src/projects/wortbox-app/illustration.jpeg" "illustration" %}
 
 {% endrow %}
 
@@ -37,6 +37,6 @@ Voluptate culpa consectetur voluptate ea nostrud consequat dolore. Laboris labor
 
 {% startrow %}
 
-<img src="./featured.jpeg" alt="featured">
+{% image "./src/projects/wortbox-app/featured.jpeg" "featured" "960,1520,2400" %}
 
 {% endrow %}

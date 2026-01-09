@@ -1,18 +1,82 @@
-import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
 import Image from "@11ty/eleventy-img";
 import path from "path";
 
-export default function (eleventyConfig) {
-  eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
+const getHeroImageStyle = async (fileName, page) => {
+  const src = path.join(path.dirname(page.inputPath), fileName);
+  
+  let images;
+  try {
+    images = await Image(src, {
+    widths: [1800, 2400, 3600],
     formats: ["webp"],
-    htmlOptions: {
-			imgAttributes: {
-				loading: "lazy",
-				decoding: "async",
-			},
-		}
+    outputDir: "./_site/assets/images/",
+    urlPath: "/assets/images/"
   });
+  } catch (error) {
+    console.log(`Missing Featured Image!`);
+    return '';
+  }
 
+  return `style="background-image: image-set(
+    url('${images.webp[0].url}') 1x,
+    url('${images.webp[1].url}') 2x,
+    url('${images.webp[2].url}') 3x
+  );"`;
+}
+
+const getImageBg = async (fileName, page) => {
+  const src = path.join(path.dirname(page.inputPath), fileName);
+
+  let images;
+  try {
+    images = await Image(src, {
+    widths: [768, 1400, 2100],
+    formats: ["webp"],
+    outputDir: "./_site/assets/images/",
+    urlPath: "/assets/images/"
+  });
+  } catch (error) {
+    console.log(`Missing Background Image!`);
+    return '';
+  }
+
+  return `style="background-image: image-set(
+    url('${images.webp[0].url}') 1x,
+    url('${images.webp[1].url}') 2x,
+    url('${images.webp[2].url}') 3x
+  );"`;
+}
+
+const getImage = async (src, alt, widths = [480, 768, 1200]) => {
+  // Since nunjucks can't parse arrays in md files -
+  // widths are passed as string and parsed here
+  let parsedWidths;
+  if (typeof widths === "string") {
+    parsedWidths = widths
+        .split(",")
+        .map(n => Number(n.trim()))
+        .filter(Boolean);
+  }
+  else parsedWidths = widths
+
+  return Image(src, {
+        widths: parsedWidths,
+        formats: ["webp", "jpeg"],
+        returnType: "html",
+        outputDir: "./_site/assets/images/",
+        urlPath: "/assets/images/",
+        htmlOptions: {
+          imgAttributes: {
+            alt,
+            sizes: "",
+            loading: "lazy",
+            decoding: "async",
+          }
+        }
+      });
+}
+
+export default function (eleventyConfig) {
   // Watch CSS changes & copy CSS
   eleventyConfig.addWatchTarget("./src/css/");
   eleventyConfig.addPassthroughCopy("./src/main-css.njk");
@@ -30,31 +94,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addShortcode('secondcolumn', () => '</div><div class="column">');
   eleventyConfig.addShortcode('endrow', () => '</div></div>');
 
-  eleventyConfig.addShortcode(
-    "bgImage",
-    async function (filename) {
-      const projectDir = path.dirname(this.page.inputPath);
-
-      const src = path.join(projectDir, filename);
-
-      let stats;
-      try {
-        stats = await Image(src, {
-        widths: [3600],
-        formats: ["webp"],
-        outputDir: "./_site/assets/images/",
-        urlPath: "/assets/images/"
-      });
-      } catch (error) {
-        console.log(`Missing Featured Image!`);
-        return '';
-      }
-
-      const image = stats.webp[0];
-
-      return `style="background-image: url('${image.url}');"`;
-    }
-  );
+  eleventyConfig.addShortcode('heroImage', getHeroImageStyle);
+  eleventyConfig.addShortcode('imageBg', getImageBg);
+  eleventyConfig.addShortcode('image', getImage);
 
   return {
     dir: {

@@ -20,13 +20,45 @@ layout: base.njk
 </section>
 
 {# Projects #}
-<section id="projects">
-    <h2>Meine Pojekte</h2>
-    {%- for project in collections.projects -%}
-    <div class="card">
-        <span>
-            {{ project.data.title }}
-        </span>
+<section id="projects" class="main-projects">
+    <div class="row-container">
+        <div class="row">
+            <div class="column">
+                <h2>Meine Pojekte</h2>
+            </div>
+            <div class="column">
+                <p>Est quis quis adipisicing. Culpa fugiat laborum proident id nostrud. Nisi ea amet aute commodo velit
+                    ex. Sint magna fugiat voluptate. Ea sit labore cillum in nulla officia occaecat sit ex labore
+                    voluptate ex laborum deserunt.</p>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="column">
+                <div class="card-container">
+                    {%- for project in collections.projects -%}
+                    <div class="card">
+                        <div class="card-image" {% imageBg "featured.jpeg" , project.page %}></div>
+                        <div class="card-title">
+                            <span>{{ project.data.title }}</span>
+                        </div>
+                        <div class="card-body">
+                        </div>
+                        <div class="card-actions">
+                            <a href="/projects/{{ project.data.slug }}">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                    <g fill="none">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+                                            stroke-width="1.5"
+                                            d="M14.4301 5.92993 20.5001 11.9999 14.4301 18.0699M3.5 12H20.33"></path>
+                                    </g>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    {%- endfor -%}
+                </div>
+            </div>
+        </div>
     </div>
-    {%- endfor -%}
 </section>
