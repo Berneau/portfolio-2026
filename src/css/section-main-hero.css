@@ -1,0 +1,120 @@
+section.main-hero {
+    --logo-animation-speed: .5s;
+    background: var(--gradient-blue-pink);
+    max-width: 100%;
+    padding: 1rem;
+    height: 100vh;
+}
+
+section.main-hero .content {
+    background: url('/assets/images/noise_light.png') repeat repeat, linear-gradient(0deg, var(--color-transparent-white), var(--color-transparent-white));
+    padding: var(--variable-padding-3rem);
+    color: var(--color-gun-metal);
+    justify-content: space-between;
+    flex-direction: column;
+    border-radius: 5px;
+    display: flex;
+    height: 100%;
+    width: 100%;
+}
+
+section.main-hero .content a {
+    color: var(--color-gun-metal);
+}
+
+section.main-hero nav {
+    font-size: clamp(.75rem, 3vw, 1.25rem);
+    justify-content: space-between;
+    container-type: inline-size;
+    display: flex;
+    height: 50px;
+    width: 100%;
+}
+
+section.main-hero .logo-wrapper {
+    display: flex;
+    height: 100%;
+}
+
+section.main-hero svg path {
+    stroke: var(--color-gun-metal);
+}
+
+section.main-hero .logo-wrapper svg {
+    transition: transform var(--logo-animation-speed);
+    height: 100%;
+}
+
+section.main-hero .logo-wrapper span {
+    transition: opacity var(--logo-animation-speed), width var(--logo-animation-speed);
+    padding: 15px 3px 0 3px;
+    max-width: min-content;
+    font-size: 1.25rem;
+    overflow-x: hidden;
+    opacity: 0;
+    width: 0;
+}
+
+section.main-hero .logo-wrapper:hover svg {
+    transform: scale(.75);
+}
+
+section.main-hero .logo-wrapper:hover span {
+    width: 100%;
+    opacity: 1;
+}
+
+section.main-hero nav ul {
+    gap: var(--variable-padding-2rem);
+    display: flex;
+}
+
+@container (width < 700px) {
+    section.main-hero nav ul {
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+section.main-hero nav ul li {
+    position: relative;
+}
+
+section.main-hero nav ul li::after {
+    transition: transform .25s ease-in-out, opacity .25s ease-in-out;
+    background: var(--gradient-blue-pink);
+    width: calc(100% - 1rem);
+    display: inline-block;
+    pointer-events: none;
+    position: absolute;
+    border-radius: 1px;
+    left: 0.5rem;
+    content: '';
+    height: 4px;
+    opacity: 0;
+    bottom: 0;
+}
+
+section.main-hero nav ul li:hover::after {
+    transform: translateY(-5px);
+    opacity: 1;
+}
+
+section.main-hero nav ul li a {
+    text-transform: uppercase;
+    min-width: max-content;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+    padding: 0.5rem;
+}
+
+section.main-hero h1 {
+    font-size: clamp(3rem, 8vw, 5rem);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+section.main-hero p {
+    font-size: 1.5rem;
+}

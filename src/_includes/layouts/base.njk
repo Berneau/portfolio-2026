@@ -50,6 +50,46 @@
             </div>
         </div>
     </footer>
+    <script>
+        const initSmoothScrolling = () => {
+            // Do not add smooth scroller class if reduced motion is prefered
+            if (window.matchMedia('(prefers-reduced-motion: reduce)') === true || window.matchMedia('(prefers-reduced-motion: reduce)').matches === true) return;
+
+            const links = document.querySelectorAll('.smooth');
+            for (const link of links) {
+                link.onclick = scrollAnchors;
+            }
+        }
+
+        // adapted from https://perishablepress.com/vanilla-javascript-scroll-anchor
+        function scrollAnchors(e, respond = null) {
+            const distanceToTop = el => Math.floor(el.getBoundingClientRect().top);
+            e.preventDefault();
+            const targetId = (respond) ? respond.getAttribute('href') : this.getAttribute('href');
+            const targetAnchor = document.querySelector(targetId);
+            if (!targetAnchor) return;
+            const originalTop = distanceToTop(targetAnchor);
+            window.scrollBy({ top: originalTop, left: 0, behavior: 'smooth' });
+            const checkIfDone = setInterval(() => {
+                const atBottom = window.innerHeight + window.pageYOffset >= document.body.offsetHeight - 2;
+                if (distanceToTop(targetAnchor) === 0 || atBottom) {
+                    targetAnchor.tabIndex = '-1';
+                    targetAnchor.focus();
+                    window.history.pushState('', '', targetId);
+                    clearInterval(checkIfDone);
+                }
+            }, 100);
+        }
+
+        // const initCopyrightDate = () => {
+        //   const thisYear = (new Date()).getFullYear();
+        //   const element = document.getElementById('date-target');
+        //   if (element) element.innerHTML = thisYear;
+        // }
+
+        initSmoothScrolling();
+        // initCopyrightDate();
+    </script>
 </body>
 
 </html>

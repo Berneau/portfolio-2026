@@ -1,9 +1,9 @@
 :root {
     --color-clear-white: #FFFFFF;
-    --color-transparent-white: rgba(255, 255, 255, 0.9);
     --color-yale-blue: #1A4A8E;
     --color-paradise-pink: #ED335B;
     --color-gun-metal: #2F3542;
+    --color-transparent-white: rgba(255, 255, 255, 0.9);
     --color-transparent-black: rgba(0, 0, 0, 0.5);
     --gradient-blue-pink: linear-gradient(90deg, var(--color-yale-blue), var(--color-paradise-pink));
     --gradient-black-black: linear-gradient(0deg, var(--color-transparent-black), var(--color-transparent-black));
