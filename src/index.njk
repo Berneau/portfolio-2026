@@ -59,53 +59,95 @@ layout: base.njk
 
 {# About #}
 <section id="about" class="main-about">
-    <h2>Bernhard Steger, ein Webentwickler</h2>
+    <div class="content">
+        <div class="row-container">
+            <div class="row">
+                <div class="column">
+                    <h2>Bernhard Steger, ein <span class="text-gradient">Webentwickler</span></h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="column"></div>
+                <div class="column">
+                    <p>aus Salzburg. Ich beschäftige mich seit über 10 Jahren mit allem, was das Web ausmacht. Egal ob
+                        Frontend oder Backend - ich liebe es, an Lösungen zu arbeiten, die sowohl gut aussehen als auch
+                        technisch überzeugen.</p>
+                    <p>Für mich geht es darum, Projekte zu entwickeln, die nicht nur funktionieren, sondern echte
+                        Erlebnisse schaffen. Dabei stehe ich immer im engen Austausch mit meinen Kunden, um ihre Ideen
+                        bestmöglich umzusetzen. Ich freue mich darauf, gemeinsam spannende Projekte anzugehen!</p>
+                    <p>Im Laufe meiner beruflichen Karriere durfte ich mit verschieden Firmen, Agenturen sowie
+                        Privatkunden
+                        zusammenarbeiten. Mehr Informationen dazu auf <a
+                            href="https://www.linkedin.com/in/bernhard-steger/" target="_blank">LinkedIn.</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
 
 </section>
 
 {# Offer #}
 <section id="services" class="main-services">
-    <h2>Meine Leistungen</h2>
+    <div class="content">
+        <div class="row-container">
+            <div class="row">
+                <div class="column">
+                    <h2>Meine Leistungen</h2>
+                </div>
+                <div class="column">
+                    <p>
+                        Nisi aliquip aute reprehenderit sunt veniam. Deserunt eu sint laboris ipsum. Ad esse culpa
+                        occaecat tempor in commodo ex sunt laboris sint aliqua culpa mollit.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
 </section>
 
 {# Projects #}
 <section id="projects" class="main-projects">
-    <div class="row-container">
-        <div class="row">
-            <div class="column">
-                <h2>Meine Pojekte</h2>
+    <div class="content">
+        <div class="row-container">
+            <div class="row">
+                <div class="column">
+                    <h2>Meine Pojekte</h2>
+                </div>
+                <div class="column">
+                    <p>Est quis quis adipisicing. Culpa fugiat laborum proident id nostrud. Nisi ea amet aute commodo
+                        velit
+                        ex. Sint magna fugiat voluptate. Ea sit labore cillum in nulla officia occaecat sit ex labore
+                        voluptate ex laborum deserunt.</p>
+                </div>
             </div>
-            <div class="column">
-                <p>Est quis quis adipisicing. Culpa fugiat laborum proident id nostrud. Nisi ea amet aute commodo velit
-                    ex. Sint magna fugiat voluptate. Ea sit labore cillum in nulla officia occaecat sit ex labore
-                    voluptate ex laborum deserunt.</p>
-            </div>
-        </div>
 
-        <div class="row">
-            <div class="column">
-                <div class="card-container">
-                    {%- for project in collections.projects -%}
-                    <div class="card">
-                        <div class="card-image" {% imageBg "featured.jpeg" , project.page %}></div>
-                        <div class="card-title">
-                            <span>{{ project.data.title }}</span>
+            <div class="row">
+                <div class="column">
+                    <div class="card-container">
+                        {%- for project in collections.projects -%}
+                        <div class="card">
+                            <div class="card-image" {% imageBg "featured.jpeg" , project.page %}></div>
+                            <div class="card-title">
+                                <span>{{ project.data.title }}</span>
+                            </div>
+                            <div class="card-body">
+                            </div>
+                            <div class="card-actions">
+                                <a href="/projects/{{ project.data.slug }}">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                        <g fill="none">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+                                                stroke-width="1.5"
+                                                d="M14.4301 5.92993 20.5001 11.9999 14.4301 18.0699M3.5 12H20.33">
+                                            </path>
+                                        </g>
+                                    </svg>
+                                </a>
+                            </div>
                         </div>
-                        <div class="card-body">
-                        </div>
-                        <div class="card-actions">
-                            <a href="/projects/{{ project.data.slug }}">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                                    <g fill="none">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
-                                            stroke-width="1.5"
-                                            d="M14.4301 5.92993 20.5001 11.9999 14.4301 18.0699M3.5 12H20.33"></path>
-                                    </g>
-                                </svg>
-                            </a>
-                        </div>
+                        {%- endfor -%}
                     </div>
-                    {%- endfor -%}
                 </div>
             </div>
         </div>

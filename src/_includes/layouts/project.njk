@@ -58,29 +58,35 @@ layout: base.njk
 </section>
 
 <section class="project-heading">
-    <h1>{{ title }}</h1>
-    <ul>
-        {%- for tech in tech -%}
-        <li>{{ tech }}</li>
-        {%- endfor -%}
-    </ul>
+    <div class="content">
+        <h1>{{ title }}</h1>
+        <ul>
+            {%- for tech in tech -%}
+            <li>{{ tech }}</li>
+            {%- endfor -%}
+        </ul>
+    </div>
 </section>
 
 <section class="project-body">
-    <div class="row-container">
-        {{ content | safe }}
+    <div class="content">
+        <div class="row-container">
+            {{ content | safe }}
+        </div>
     </div>
 </section>
 
 <section class="project-next">
-    <a href="/projects/{{ nextLink }}">
-        Nächstes Projekt
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-            <g fill="none">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
-                    d="M14.4301 5.92993 20.5001 11.9999 14.4301 18.0699M3.5 12H20.33"></path>
-            </g>
-        </svg>
-    </a>
-    <span>{{ nextName }}</span>
+    <div class="content">
+        <a href="/projects/{{ nextLink }}">
+            Nächstes Projekt
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <g fill="none">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5"
+                        d="M14.4301 5.92993 20.5001 11.9999 14.4301 18.0699M3.5 12H20.33"></path>
+                </g>
+            </svg>
+        </a>
+        <span>{{ nextName }}</span>
+    </div>
 </section>

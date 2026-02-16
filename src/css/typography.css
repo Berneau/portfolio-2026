@@ -31,8 +31,16 @@ body {
     color: var(--color-gun-metal);
 }
 
-h1 {
-    font-weight: normal;
+h2 {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+h4 {
+    text-transform: uppercase;
+}
+
+a {
+    color: var(--color-gun-metal);
 }
 
 .text-gradient {
