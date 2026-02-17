@@ -2,3 +2,44 @@ section.main-services {
     background-color: var(--color-gun-metal);
     color: var(--color-clear-white);
 }
+
+.grid-wrapper {
+    grid-template-rows: 100px 350px 150px;
+    max-width: var(--default-max-width);
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: var(--default-padding);
+    display: grid;
+    width: 100%;
+    gap: 1rem;
+    grid-template-areas:
+        '. first .'
+        'second first third'
+        'fourth fourth fourth';
+}
+
+.grid-wrapper div {
+    background-color: var(--color-clear-white);
+    padding: var(--default-padding);
+    border-radius: .25rem;
+    padding: 1rem;
+}
+
+.grid-wrapper div:first-of-type {
+    background: linear-gradient(45deg, var(--color-yale-blue), var(--color-paradise-pink));
+    grid-area: first;
+}
+
+.grid-wrapper div:nth-of-type(2) {
+    color: var(--color-gun-metal);
+    grid-area: second;
+}
+
+.grid-wrapper div:nth-of-type(3) {
+    color: var(--color-gun-metal);
+    grid-area: third;
+}
+
+.grid-wrapper div:nth-of-type(4) {
+    color: var(--color-gun-metal);
+    grid-area: fourth;
+}
