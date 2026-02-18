@@ -6,21 +6,22 @@ section.main-projects .card-container {
 
 section.main-projects .card {
     background-color: var(--color-clear-white);
+    grid-template-rows: min-content 1fr 48px;
+    border-radius: var(--border-radius-sm);
     padding: var(--variable-padding-1rem);
     gap: var(--variable-padding-1rem);
+    grid-template-columns: 1fr 1fr;
     max-height: calc(1500px / 4);
-    border-radius: 5px;
+    scroll-margin-top: 1rem;
     display: grid;
     height: 25vw;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: min-content 1fr 48px;
 }
 
 section.main-projects .card .card-image {
+    border-radius: var(--border-radius-sm);
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
-    border-radius: 5px;
     grid-column: 1 / 2;
     grid-row: 1 / 4;
 }

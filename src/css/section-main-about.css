@@ -1,0 +1,16 @@
+section.main-about .tag-list {
+    margin-bottom: 1rem;
+}
+
+section.main-about .image-wrapper {
+    max-width: 500px;
+}
+
+section.main-about .big-link {
+    margin-top: var(--variable-padding-2rem);
+    font-size: 2rem;
+}
+
+section.main-about .big-link svg {
+    width: 38px;
+}

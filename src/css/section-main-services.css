@@ -19,8 +19,8 @@ section.main-services {
 
 .grid-wrapper div {
     background-color: var(--color-clear-white);
+    border-radius: var(--border-radius-sm);
     padding: var(--default-padding);
-    border-radius: .25rem;
     padding: 1rem;
 }
 

@@ -1,28 +1,3 @@
-section.project-next a {
-    color: var(--color-gun-metal);
-    text-decoration: none;
-    font-size: 3rem;
-    display: flex;
-}
-
 section.project-next span {
     font-size: 1.2rem;
-}
-
-section.project-next svg {
-    transition: margin .3s;
-    margin-left: .5rem;
-    width: 64px;
-}
-
-section.project-next svg path {
-    stroke: var(--color-gun-metal);
-}
-
-section.project-next a:hover {
-    text-decoration: underline;
-}
-
-section.project-next a:hover svg {
-    margin-left: 1rem;
 }

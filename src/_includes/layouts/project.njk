@@ -60,9 +60,9 @@ layout: base.njk
 <section class="project-heading">
     <div class="content">
         <h1>{{ title }}</h1>
-        <ul>
+        <ul class="tag-list">
             {%- for tech in tech -%}
-            <li>{{ tech }}</li>
+            <li class="tag">{{ tech }}</li>
             {%- endfor -%}
         </ul>
     </div>
@@ -78,7 +78,7 @@ layout: base.njk
 
 <section class="project-next">
     <div class="content">
-        <a href="/projects/{{ nextLink }}">
+        <a href="/projects/{{ nextLink }}" class="big-link">
             Nächstes Projekt
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
                 <g fill="none">

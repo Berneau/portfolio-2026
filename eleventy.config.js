@@ -30,11 +30,11 @@ const getImageBg = async (fileName, page) => {
   let images;
   try {
     images = await Image(src, {
-    widths: [768, 1400, 2100],
-    formats: ["webp"],
-    outputDir: "./_site/assets/images/",
-    urlPath: "/assets/images/"
-  });
+      widths: [768, 1400, 2100],
+      formats: ["avif", "webp", "jpeg"],
+      outputDir: "./_site/assets/images/",
+      urlPath: "/assets/images/"
+    });
   } catch (error) {
     console.log(`Missing Background Image!`);
     return '';
@@ -47,34 +47,22 @@ const getImageBg = async (fileName, page) => {
   );"`;
 }
 
-const getImage = async (src, alt, widths = [480, 768, 1200]) => {
-  // Since nunjucks can't parse arrays in md files -
-  // widths are passed as string and parsed here
-  let parsedWidths;
-  if (typeof widths === "string") {
-    parsedWidths = widths
-        .split(",")
-        .map(n => Number(n.trim()))
-        .filter(Boolean);
-  }
-  else parsedWidths = widths
-
-  return Image(src, {
-        widths: parsedWidths,
-        formats: ["webp", "jpeg"],
-        returnType: "html",
-        outputDir: "./_site/assets/images/",
-        urlPath: "/assets/images/",
-        htmlOptions: {
-          imgAttributes: {
-            alt,
-            sizes: "",
-            loading: "lazy",
-            decoding: "async",
-          }
+const getImage = async (src, alt, sizes = "(max-width: 768px) 100vw, 600px") =>
+    Image(src, {
+      widths: [480, 768, 1200, 1600, 2000],
+      formats: ["avif", "webp", "jpeg"],
+      returnType: "html",
+      outputDir: "./_site/assets/images/",
+      urlPath: "/assets/images/",
+      htmlOptions: {
+        imgAttributes: {
+          alt,
+          sizes,
+          loading: "lazy",
+          decoding: "async",
         }
-      });
-}
+      }
+    });
 
 export default function (eleventyConfig) {
   // Watch CSS changes & copy CSS

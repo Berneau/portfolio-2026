@@ -10,18 +10,6 @@ section.project-heading h1 {
     margin-right: 3rem;
 }
 
-section.project-heading ul {
-    display: flex;
-    gap: 1rem;
-}
-
-section.project-heading ul li {
-    background-color: var(--color-clear-white);
-    max-height: min-content;
-    border-radius: 5px;
-    padding: 5px 10px;
-}
-
 @container (width < 700px) {
     section.project-heading {
         flex-wrap: wrap;
