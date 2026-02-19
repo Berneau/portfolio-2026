@@ -4,7 +4,7 @@ import path from "path";
 
 const getImageBg = async(fileName, page, widths = [800, 1600, 2400]) => {
   const src = path.join(path.dirname(page.inputPath), fileName);
-  
+
   let images;
   try {
     images = await Image(src, {
@@ -35,7 +35,7 @@ const getImageBg = async(fileName, page, widths = [800, 1600, 2400]) => {
   `;
 }
 
-const getHeroImageStyle = async (fileName, page) => getImageBg(fileName, page, [1800, 2400, 3600]);
+const getHeroImageStyle = async (fileName, page) => getImageBg(fileName, page, [1800, 2200, 2700]);
 
 const getImage = async (src, alt, sizes = "(max-width: 768px) 100vw, 600px") =>
     Image(src, {

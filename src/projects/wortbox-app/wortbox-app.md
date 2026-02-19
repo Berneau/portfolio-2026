@@ -8,13 +8,14 @@ nextName: Buchhaltung leicht gemacht
 tech:
     - Vue.js
     - Desktop App
+    - Tauri
     - UI/UX
 excerpt: Do irure ipsum nostrud sint culpa. Id labore et labore adipisicing aliquip duis officia aliqua culpa laborum. Cupidatat aute esse et id veniam eiusmod tempor laboris ut ullamco culpa.
 ---
 
 {% startrow %}
 
-## Outline
+## Übersicht
 
 {% secondcolumn %}
 
@@ -26,11 +27,11 @@ Voluptate culpa consectetur voluptate ea nostrud consequat dolore. Laboris labor
 
 {% startrow %}
 
-{% image "./src/projects/wortbox-app/home.jpeg" "home" %}
+{% image "./src/projects/wortbox-app/illustration.jpeg" "Illustration" %}
 
 {% secondcolumn %}
 
-{% image "./src/projects/wortbox-app/illustration.jpeg" "illustration" %}
+{% image "./src/projects/wortbox-app/home.jpeg" "Startseite des Programmes" %}
 
 {% endrow %}
 
@@ -38,6 +39,7 @@ Voluptate culpa consectetur voluptate ea nostrud consequat dolore. Laboris labor
 
 {% startrow %}
 
-{% image "./src/projects/wortbox-app/featured.jpeg" "featured" "960,1520,2400" %}
+{% image "./src/projects/wortbox-app/gamemodes.jpeg" "Trainiermodus-Auswahl" "960,1520,2400" %}
 
 {% endrow %}
+
