@@ -1,8 +1,18 @@
+section.main-about {
+    container-type: inline-size;
+}
+
+@container (width < 768px) {
+    section.main-about .tag-list {
+        display: none;
+    }
+}
+
 section.main-about .tag-list {
     margin-bottom: 1rem;
 }
 
-section.main-about .image-wrapper {
+section.main-about picture {
     max-width: 500px;
 }
 

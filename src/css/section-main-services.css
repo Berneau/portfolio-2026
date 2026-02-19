@@ -1,6 +1,7 @@
 section.main-services {
     background-color: var(--color-gun-metal);
     color: var(--color-clear-white);
+    container-type: inline-size;
 }
 
 .grid-wrapper {
@@ -20,8 +21,19 @@ section.main-services {
 .grid-wrapper div {
     background-color: var(--color-clear-white);
     border-radius: var(--border-radius-sm);
-    padding: var(--default-padding);
     padding: 1rem;
+}
+
+@container (width < 768px) {
+    .grid-wrapper {
+        grid-template-rows: repeat(4, auto);
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            'first'
+            'second'
+            'third'
+            'fourth';
+    }
 }
 
 .grid-wrapper div:first-of-type {

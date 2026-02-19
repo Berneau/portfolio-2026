@@ -1,17 +1,19 @@
+section.project-heading {
+    container-type: inline-size;
+}
+
 section.project-heading .content {
-    justify-content: space-between;
-    align-items: center;
+    flex-direction: column;
     display: flex;
     gap: 1rem;
 }
 
 section.project-heading h1 {
-    font-size: clamp(1rem, 8vw, 3rem);
-    margin-right: 3rem;
+    font-size: clamp(1rem, 6.5vw, 3rem);
 }
 
-@container (width < 700px) {
-    section.project-heading {
-        flex-wrap: wrap;
+@container (width < 768px) {
+    section.project-heading .content {
+        padding: var(--variable-padding-5rem) var(--variable-padding-4rem);
     }
 }

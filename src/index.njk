@@ -64,14 +64,12 @@ layout: base.njk
         <div class="row-container">
             <div class="row">
                 <div class="column">
-                    <h1>Bernhard Steger, ein <span class="text-gradient">Webentwickler</span></h1>
+                    <h1>Bernhard Steger, ein <span class="text-gradient">Webentwickler...</span></h1>
                 </div>
             </div>
             <div class="row">
                 <div class="column">
-                    <div class="image-wrapper">
-                        {% image "./src/assets/images/portrait.png", "Stilisiertes Portrait von Bernhard Steger" %}
-                    </div>
+                    {% image "./src/assets/images/portrait.png", "Stilisiertes Portrait von Bernhard Steger" %}
                 </div>
                 <div class="column">
                     <ul class="tag-list">
@@ -80,7 +78,8 @@ layout: base.njk
                         <li class="tag">Backend</li>
                     </ul>
 
-                    <p>aus Salzburg. Ich beschäftige mich seit über 10 Jahren mit allem, was das Web ausmacht. Egal ob
+                    <p>...aus Salzburg. Ich beschäftige mich seit über 10 Jahren mit allem, was das Web ausmacht. Egal
+                        ob
                         Frontend oder Backend - ich liebe es, an Lösungen zu arbeiten, die sowohl gut aussehen als auch
                         technisch überzeugen.</p>
                     <p>Für mich geht es darum, Projekte zu entwickeln, die nicht nur funktionieren, sondern echte
@@ -176,6 +175,9 @@ layout: base.njk
                                 <span>{{ project.data.title }}</span>
                             </div>
                             <div class="card-body">
+                                <p>
+                                    {{ project.data.excerpt }}
+                                </p>
                             </div>
                             <div class="card-actions">
                                 <a href="/projects/{{ project.data.slug }}"

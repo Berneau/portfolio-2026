@@ -26,7 +26,7 @@ section {
 }
 
 section .content {
-    padding: var(--variable-padding-10rem) var(--variable-padding-2rem);
+    padding: var(--variable-padding-10rem) var(--variable-padding-4rem);
     max-width: 1500px;
     width: 100%;
 }

@@ -1,5 +1,5 @@
 ---
-title: Wortbox App
+title: Rechtschreibtrainer für Legasthenie
 slug: wortbox-app
 layout: project.njk
 tags: projects
@@ -9,6 +9,7 @@ tech:
     - Vue.js
     - Desktop App
     - UI/UX
+excerpt: Do irure ipsum nostrud sint culpa. Id labore et labore adipisicing aliquip duis officia aliqua culpa laborum. Cupidatat aute esse et id veniam eiusmod tempor laboris ut ullamco culpa.
 ---
 
 {% startrow %}
