@@ -1,5 +1,5 @@
 ---
-title: Stillzeit
+title: Stillzeit - Klarer Auftritt für persönliche Beratung
 slug: stillzeit
 layout: project.njk
 tags: projects
@@ -8,7 +8,8 @@ nextName: Legasthenie
 tech:
     - UI/UX
     - Wordpress
-excerpt: Do irure ipsum nostrud sint culpa. Id labore et labore adipisicing aliquip duis officia aliqua culpa laborum. Cupidatat aute esse et id veniam eiusmod tempor laboris ut ullamco culpa.
+    - SEO
+excerpt: Für Stillzeit habe ich einen einladenden und strukturierten Webauftritt konzipiert und umgesetzt. Ziel war es, Vertrauen aufzubauen und gleichzeitig eine klare Orientierung für werdende und junge Eltern zu schaffen.
 ---
 
 {% startrow %}
@@ -17,7 +18,7 @@ excerpt: Do irure ipsum nostrud sint culpa. Id labore et labore adipisicing aliq
 
 {% secondcolumn %}
 
-Voluptate culpa consectetur voluptate ea nostrud consequat dolore. Laboris labore ea excepteur reprehenderit do duis do est sit minim elit. Ullamco cupidatat exercitation anim consectetur. Duis minim non minim. Consectetur irure dolor voluptate velit ex incididunt do.
+Für Stillzeit habe ich einen einladenden und strukturierten Webauftritt konzipiert und umgesetzt. Ziel war es, Vertrauen aufzubauen und gleichzeitig eine klare Orientierung für werdende und junge Eltern zu schaffen. Der Fokus lag auf einer ruhigen, intuitiven Nutzerführung sowie einer suchmaschinenoptimierten Struktur zur besseren Auffindbarkeit. Die Umsetzung erfolgte auf Basis eines von Grund auf erstelltem Theme für WordPress.
 
 {% endrow %}
 
