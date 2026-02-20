@@ -17,8 +17,8 @@ section.main-projects .card {
     padding: 1rem;
     height: 25vw;
     grid-template-areas:
-        'image title title'
-        'image body body'
+        'image title .'
+        'image body .'
         'image . actions';
 }
 
@@ -26,6 +26,7 @@ section.main-projects .card {
     section.main-projects .card {
         grid-template-rows: 30vw auto auto auto;
         grid-template-columns: 1fr;
+        max-height: unset;
         height: auto;
         grid-template-areas:
             'image'
