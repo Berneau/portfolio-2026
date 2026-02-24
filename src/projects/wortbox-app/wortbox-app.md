@@ -39,7 +39,7 @@ Voluptate culpa consectetur voluptate ea nostrud consequat dolore. Laboris labor
 
 {% startrow %}
 
-{% image "./src/projects/wortbox-app/gamemodes.jpeg" "Trainiermodus-Auswahl" "960,1520,2400" %}
+{% wideImage "./src/projects/wortbox-app/gamemodes.jpeg" "Trainiermodus-Auswahl" %}
 
 {% endrow %}
 

@@ -2,44 +2,13 @@ import Image from "@11ty/eleventy-img";
 import CleanCSS from "clean-css";
 import path from "path";
 
-const getImageBg = async(fileName, page, widths = [800, 1600, 2400]) => {
-  const src = path.join(path.dirname(page.inputPath), fileName);
+// transforms the images at build time and loads returns the html for the image
+const transformImage = async (options) => {
+  const { src, widths, sizes, alt, priority = false, transitionName } = options;
 
-  let images;
   try {
-    images = await Image(src, {
-    widths,
-    formats: ["avif", "webp", "jpeg"],
-    outputDir: "./_site/assets/images/",
-    urlPath: "/assets/images/"
-  });
-  } catch (error) {
-    console.log(`Missing Image: ${fileName}`);
-    return '';
-  }
-
-  const avif = images.avif;
-  const webp = images.webp;
-  const jpeg = images.jpeg;
-
-  return `
-    style="
-      background-image: url('${jpeg[1].url}');
-      background-image: image-set(
-        url('${avif[1].url}') type('image/avif') 1x,
-        url('${avif[2].url}') type('image/avif') 2x,
-        url('${webp[1].url}') type('image/webp') 1x,
-        url('${webp[2].url}') type('image/webp') 2x
-      );
-    "
-  `;
-}
-
-const getHeroImageStyle = async (fileName, page) => getImageBg(fileName, page, [1800, 2200, 2700]);
-
-const getImage = async (src, alt, sizes = "(max-width: 768px) 100vw, 600px") =>
-    Image(src, {
-      widths: [480, 768, 1200, 1600, 2000],
+    return Image(src, {
+      widths,
       formats: ["avif", "webp", "jpeg"],
       returnType: "html",
       outputDir: "./_site/assets/images/",
@@ -48,11 +17,29 @@ const getImage = async (src, alt, sizes = "(max-width: 768px) 100vw, 600px") =>
         imgAttributes: {
           alt,
           sizes,
-          loading: "lazy",
-          decoding: "async",
-        }
+          ...(!priority && { loading: "lazy", decoding: "async" }),
+          ...(priority && { fetchPriority: "high" }),
+          ...(transitionName && { style: `view-transition-name: ${transitionName}` })
+        },
       }
     });
+  } catch (error) {
+    if (error.code === 'ENOENT') console.log(`Missing Image: ${error.path}`);
+    else console.log(error);
+  }
+}
+
+// Wide image with fetchprio high
+const getHeroImage = async (src, alt, transitionName) =>
+  transformImage({ src, alt, sizes: "(max-width: 2700px) 100vw, 1000px", widths: [1600, 2200, 2700, "auto"], priority: true, transitionName });
+
+// Widths and default size for wide images
+const getWideImage = async (src, alt, transitionName) =>
+  transformImage({ src, alt, sizes: "(max-width: 1400px) 100vw, 1000px", widths: [1600, 2200, 2700, "auto"], transitionName });
+
+// Default widths and sizes
+const getImage = async (src, alt, transitionName) =>
+  transformImage({ src, alt, sizes: "(max-width: 768px) 100vw, 600px", widths: [480, 768, 1200, 1920, "auto"], transitionName });
 
 export default function (eleventyConfig) {
   // Watch CSS changes
@@ -76,9 +63,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addShortcode('startrow', () => '<div class="row"><div class="column">');
   eleventyConfig.addShortcode('secondcolumn', () => '</div><div class="column">');
   eleventyConfig.addShortcode('endrow', () => '</div></div>');
-  eleventyConfig.addShortcode('heroImage', getHeroImageStyle);
-  eleventyConfig.addShortcode('imageBg', getImageBg);
   eleventyConfig.addShortcode('image', getImage);
+  eleventyConfig.addShortcode('wideImage', getWideImage);
+  eleventyConfig.addShortcode('heroImage', getHeroImage);
 
   return {
     dir: {

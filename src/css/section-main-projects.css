@@ -11,41 +11,33 @@ section.main-projects .card {
     border-radius: var(--border-radius-sm);
     gap: var(--variable-padding-1rem);
     grid-template-columns: 1fr 1fr;
-    max-height: calc(1500px / 4);
     scroll-margin-top: 1rem;
+    height: 25vw;
+    max-height: 300px;
     display: grid;
     padding: 1rem;
-    height: 25vw;
     grid-template-areas:
         'image title .'
         'image body .'
         'image . actions';
 }
 
-@container (width < 768px) {
-    section.main-projects .card {
-        grid-template-rows: 30vw auto auto auto;
-        grid-template-columns: 1fr;
-        max-height: unset;
-        height: auto;
-        grid-template-areas:
-            'image'
-            'title'
-            'body'
-            'actions';
-    }
-
-    section.main-projects .card .card-actions svg {
-        width: 32px;
-    }
-}
-
 section.main-projects .card .card-image {
     border-radius: var(--border-radius-sm);
-    background-position: center center;
-    background-repeat: no-repeat;
-    background-size: cover;
+    position: relative;
     grid-area: image;
+    overflow: hidden;
+    display: grid;
+}
+
+section.main-projects .card .card-image img {
+    object-position: center;
+    object-fit: cover;
+    max-width: unset;
+    max-height: 100%;
+    border-radius: 0;
+    height: 100%;
+    width: 100%;
 }
 
 section.main-projects .card .card-title {
@@ -59,6 +51,16 @@ section.main-projects .card .card-title span {
 
 section.main-projects .card .card-body {
     grid-area: body;
+}
+
+section.main-projects .card .card-body p {
+    -webkit-line-clamp: 5;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+
+    /* Chromium */
+    line-clamp: 5;
 }
 
 section.main-projects .card .card-actions {
@@ -76,4 +78,37 @@ section.main-projects .card .card-actions svg {
     transition: margin .3s;
     margin: 0 10px 0 0;
     height: 48px;
+}
+
+@container (width < 1350px) {
+    section.main-projects .card .card-body p {
+        -webkit-line-clamp: 4;
+        line-clamp: 4;
+    }
+}
+
+@container (width < 900px) {
+    section.main-projects .card {
+        grid-template-rows: 200px auto 1fr auto;
+        grid-template-columns: 1fr;
+        max-height: 450px;
+        height: 450px;
+        grid-template-areas:
+            'image'
+            'title'
+            'body'
+            'actions';
+    }
+
+    section.main-projects .card .card-actions svg {
+        width: 32px;
+    }
+}
+
+@container (width < 768px) {
+    section.main-projects .card {
+        grid-template-rows: 150px auto 1fr auto;
+        max-height: 400px;
+        height: 400px;
+    }
 }

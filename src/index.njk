@@ -170,9 +170,13 @@ layout: base.njk
                     <div class="card-container">
                         {%- for project in collections.projects -%}
                         <div class="card" id="projects-{{project.data.slug}}">
-                            <div class="card-image" {% imageBg "featured.jpeg" , project.page %}></div>
+                            <div class="card-image">
+                                {% image "./src/projects/"+ project.data.slug +"/featured.jpeg", "Projekt-Bild von "+
+                                project.data.title, "featured-image--"+ project.data.slug %}
+                            </div>
                             <div class="card-title">
-                                <span>{{ project.data.title }}</span>
+                                <span style="view-transition-name: featured-title--{{ project.data.slug }}">{{
+                                    project.data.title }}</span>
                             </div>
                             <div class="card-body">
                                 <p>

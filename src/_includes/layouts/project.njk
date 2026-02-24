@@ -3,7 +3,8 @@ layout: base.njk
 ---
 
 <section class="project-hero">
-    <div class="content" {% heroImage "featured.jpeg" , page %}>
+    <div class="content">
+        {% heroImage "./src/projects/"+ slug +"/featured.jpeg", "Projekt-Bild von "+ title, "featured-image--"+ slug %}
         <header>
             <a href="/">
                 <div class="logo-wrapper">
@@ -59,7 +60,7 @@ layout: base.njk
 
 <section class="project-heading">
     <div class="content">
-        <h1>{{ title }}</h1>
+        <h1 style="view-transition-name: featured-title--{{ slug }}">{{ title }}</h1>
         <ul class="tag-list">
             {%- for tech in tech -%}
             <li class="tag">{{ tech }}</li>

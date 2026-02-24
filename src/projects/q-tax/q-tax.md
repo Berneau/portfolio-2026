@@ -1,5 +1,5 @@
 ---
-title: Q-Tax
+title: Q-Tax - EAR mit intelligenter Unterstützung
 slug: q-tax
 layout: project.njk
 tags: projects
@@ -9,7 +9,7 @@ tech:
     - UI/UX
     - Angular
     - Material Design
-excerpt: Do irure ipsum nostrud sint culpa. Id labore et labore adipisicing aliquip duis officia aliqua culpa laborum. Cupidatat aute esse et id veniam eiusmod tempor laboris ut ullamco culpa.
+excerpt: Q-Tax war ein digitaler Eingaben-Ausgaben-Rechner zur strukturierten Vorerfassung von Rechnungen und Belegen. Ziel war es, Mandanten der Steuerkanzlei Moore Salzburg (und auch anderen Kanzleien) eine einfache Möglichkeit zu bieten, ihre Buchhaltung vorzubereiten und dadurch Zeit und Kosten zu sparen. Das System unterstützte eine automatische Belegerkennung mit intelligenter Kategorisierung und Vorschlägen. Ich verantwortete im Team die Umsetzung des Frontends mit Angular im Material Design. Nach rund zehn Jahren produktivem Einsatz wurde Q-Tax 2025 eingestellt.
 ---
 
 {% startrow %}
@@ -18,7 +18,7 @@ excerpt: Do irure ipsum nostrud sint culpa. Id labore et labore adipisicing aliq
 
 {% secondcolumn %}
 
-Q-Tax unterstützt Klient:innen und Vertriebspartner mit moderner Buchhaltung. Belege lassen sich einfach und intuitiv erfassen und buchen. Mit der einfachen App bzw. Web-App kann die Buchhaltung von überall und zu jeder Zeit erledigt werden. Im Projekt-Team war meine Aufgabe die Gestaltung und Programmierung der Web-App. Umgesetzt wurde die Applikation mit Angular im Material Design.
+Q-Tax war ein digitaler Eingaben-Ausgaben-Rechner zur strukturierten Vorerfassung von Rechnungen und Belegen. Ziel war es, Mandanten der Steuerkanzlei Moore Salzburg (und auch anderen Kanzleien) eine einfache Möglichkeit zu bieten, ihre Buchhaltung vorzubereiten und dadurch Zeit und Kosten zu sparen. Das System unterstützte eine automatische Belegerkennung mit intelligenter Kategorisierung und Vorschlägen. Ich verantwortete im Team die Umsetzung des Frontends mit Angular im Material Design. Nach rund zehn Jahren produktivem Einsatz wurde Q-Tax 2025 eingestellt.
 
 {% endrow %}
 
