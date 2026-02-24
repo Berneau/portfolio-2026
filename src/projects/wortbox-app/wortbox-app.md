@@ -1,5 +1,5 @@
 ---
-title: Rechtschreibtrainer für Legasthenie
+title: Interaktives Lesetraining mit Echt- und Pseudowörtern
 slug: wortbox-app
 layout: project.njk
 tags: projects
@@ -10,7 +10,7 @@ tech:
     - Desktop App
     - Tauri
     - UI/UX
-excerpt: Do irure ipsum nostrud sint culpa. Id labore et labore adipisicing aliquip duis officia aliqua culpa laborum. Cupidatat aute esse et id veniam eiusmod tempor laboris ut ullamco culpa.
+excerpt: Diese Desktop-Anwendung für Wortbox unterstützt ein schnelles, wiederholbares Lesetraining mit klarer Struktur. Wörter erscheinen für definierte Zeitintervalle am Bildschirm und fördern so die Automatisierung von Leseprozessen. Neben realen Wortlisten können auch systematisch aufgebaute Pseudowörter eingesetzt werden, um gezielt bestimmte Laut- und Buchstabenkombinationen zu trainieren. Alle relevanten Parameter sind frei einstellbar, wodurch Therapeut:innen die Übungen exakt anpassen können.
 ---
 
 {% startrow %}
@@ -19,7 +19,7 @@ excerpt: Do irure ipsum nostrud sint culpa. Id labore et labore adipisicing aliq
 
 {% secondcolumn %}
 
-Voluptate culpa consectetur voluptate ea nostrud consequat dolore. Laboris labore ea excepteur reprehenderit do duis do est sit minim elit. Ullamco cupidatat exercitation anim consectetur. Duis minim non minim. Consectetur irure dolor voluptate velit ex incididunt do.
+Diese Desktop-Anwendung für Wortbox unterstützt ein schnelles, wiederholbares Lesetraining mit klarer Struktur. Wörter erscheinen für definierte Zeitintervalle am Bildschirm und fördern so die Automatisierung von Leseprozessen. Neben realen Wortlisten können auch systematisch aufgebaute Pseudowörter eingesetzt werden, um gezielt bestimmte Laut- und Buchstabenkombinationen zu trainieren. Alle relevanten Parameter sind frei einstellbar, wodurch Therapeut:innen die Übungen exakt anpassen können.
 
 {% endrow %}
 
