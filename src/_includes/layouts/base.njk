@@ -13,6 +13,35 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="description"
         content="Hi, ich bin Bernhard, Web-Entwickler mit Leidenschaft für moderne Webtechnologien. Lass uns zusammen deine Ideen in maßgeschneiderte, responsive Websites verwandeln - individuell, kreativ und technisch auf dem neuesten Stand.">
+    <style>
+        @font-face {
+            src: url('/assets/fonts/Poppins-Regular.woff2');
+            font-family: 'Poppins';
+            font-weight: normal;
+            font-display: swap;
+        }
+
+        @font-face {
+            src: url('/assets/fonts/Poppins-SemiBold.woff2');
+            font-family: 'Poppins';
+            font-display: swap;
+            font-weight: 600;
+        }
+
+        /* While Poppins is loading, uses this for reduced CLS */
+        /* https://github.com/khempenius/font-fallbacks-dataset */
+        @font-face {
+            font-family: 'Poppins Fallback';
+            src: local('Arial');
+            ascent-override: 105%;
+            descent-override: 35%;
+            line-gap-override: 10%;
+        }
+
+        body {
+            font-family: 'Poppins', 'Poppins Fallback', sans-serif;
+        }
+    </style>
 </head>
 
 <body>
