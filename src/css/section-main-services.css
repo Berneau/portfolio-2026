@@ -4,8 +4,12 @@ section.main-services {
     container-type: inline-size;
 }
 
+section.main-services h3 {
+    font-size: clamp(1.2rem, 3.5vw, 1.5rem)
+}
+
 .grid-wrapper {
-    grid-template-rows: 100px 350px 150px;
+    grid-template-rows: 100px 1fr auto;
     max-width: var(--default-max-width);
     grid-template-columns: 1fr 1fr 1fr;
     margin-top: var(--default-padding);
