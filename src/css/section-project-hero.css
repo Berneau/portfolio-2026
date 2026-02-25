@@ -18,7 +18,7 @@ section.project-hero .content {
     width: 100%;
 }
 
-section.project-hero picture {
+section.project-hero img {
     object-position: center;
     position: absolute;
     object-fit: cover;

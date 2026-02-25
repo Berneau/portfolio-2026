@@ -25,10 +25,10 @@ section.main-services h3 {
 .grid-wrapper div {
     background-color: var(--color-clear-white);
     border-radius: var(--border-radius-sm);
-    padding: 1rem;
+    padding: var(--variable-padding-3rem);
 }
 
-@container (width < 768px) {
+@container (width < 900px) {
     .grid-wrapper {
         grid-template-rows: repeat(4, auto);
         grid-template-columns: 1fr;
