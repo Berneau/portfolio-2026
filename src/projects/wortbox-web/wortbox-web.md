@@ -22,3 +22,23 @@ Für Wortbox entstand ein klar strukturierter Webauftritt, der Inhalte bewusst r
 
 {% endrow %}
 
+
+{% startrow %}
+
+{% image "./src/projects/wortbox-web/logo.jpeg" "Wortbox Logo" %}
+
+{% secondcolumn %}
+
+{% image "./src/projects/wortbox-web/home.jpeg" "Homepage der Website" %}
+
+{% endrow %}
+
+{% startrow %}
+
+{% image "./src/projects/wortbox-web/therapie.jpeg" "Therapie-Abschnitt" %}
+
+{% secondcolumn %}
+
+{% image "./src/projects/wortbox-web/boxes.jpeg" "Drei-spaltiges Layout mit Wortboxen" %}
+
+{% endrow %}

@@ -6,7 +6,7 @@ tags: projects
 nextLink: wortbox-app
 nextName: Legasthenie
 tech:
-    - UI/UX
+    - Logo-Design
     - Wordpress
     - SEO
 excerpt: Für Stillzeit habe ich einen einladenden und strukturierten Webauftritt konzipiert und umgesetzt. Ziel war es, Vertrauen aufzubauen und gleichzeitig eine klare Orientierung für werdende und junge Eltern zu schaffen. Der Fokus lag auf einer ruhigen, intuitiven Nutzerführung sowie einer suchmaschinenoptimierten Struktur zur besseren Auffindbarkeit. Die Umsetzung erfolgte auf Basis eines von Grund auf erstelltem Theme für WordPress.
@@ -30,7 +30,7 @@ Für Stillzeit habe ich einen einladenden und strukturierten Webauftritt konzipi
 
 {% secondcolumn %}
 
-{% image "./src/projects/stillzeit/home.jpeg" "Homepage des Website" %}
+{% image "./src/projects/stillzeit/home.jpeg" "Homepage der Website" %}
 
 {% endrow %}
 

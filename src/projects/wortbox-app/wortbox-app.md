@@ -39,7 +39,11 @@ Diese Desktop-Anwendung für Wortbox unterstützt ein schnelles, wiederholbares 
 
 {% startrow %}
 
-{% wideImage "./src/projects/wortbox-app/gamemodes.jpeg" "Trainiermodus-Auswahl" %}
+{% image "./src/projects/wortbox-app/real-words.jpeg" "Echtwort-Auswahl" %}
+
+{% secondcolumn %}
+
+{% image "./src/projects/wortbox-app/pseudo-words.jpeg" "Pseudowort-Auswahl" %}
 
 {% endrow %}
 
