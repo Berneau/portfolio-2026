@@ -34,7 +34,7 @@ section.main-hero nav {
 
 section.main-hero .logo-wrapper {
     display: flex;
-    height: 100%;
+    height: 50px;
 }
 
 section.main-hero svg path {

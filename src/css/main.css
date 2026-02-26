@@ -70,11 +70,6 @@ div.row>div.column:not(:only-child) {
     width: calc(50% - var(--variable-padding-2rem) / 2);
 }
 
-
-div.column img {
-    border-radius: var(--border-radius-lg);
-}
-
 @container (width < 700px) {
     div.row>div.column:not(:only-child) {
         min-width: 100%;
