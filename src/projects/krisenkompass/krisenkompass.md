@@ -22,7 +22,33 @@ Der Krisenkompass macht wissenschaftliche Analyse praxisnah nutzbar. Ein von der
 {% endrow %}
 
 
+{% startrow %}
+
+{% image "./src/projects/krisenkompass/home.jpeg" "Ansicht Startseite" %}
+
+{% secondcolumn %}
+
+{% image "./src/projects/krisenkompass/frage.jpeg" "Ansicht Fragebogen" %}
+
+{% endrow %}
 
 
+{% startrow %}
+
+{% image "./src/projects/krisenkompass/sicher.jpeg" "Ansicht gutes Ergebnis" %}
+
+{% secondcolumn %}
+
+{% image "./src/projects/krisenkompass/krise.jpeg" "Ansicht Krise" %}
+
+{% endrow %}
 
 
+{% startrow %}
+
+{% image "./src/projects/krisenkompass/summary.jpeg" "Ansicht PDF Download" %}
+
+{% secondcolumn %}
+
+
+{% endrow %}

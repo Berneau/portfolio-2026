@@ -21,3 +21,13 @@ Für David Mahler stand beim Redesign vor allem die nachhaltige Weiterentwicklun
 
 {% endrow %}
 
+
+{% startrow %}
+
+{% image "./src/projects/david-mahler/home.jpeg" "Hero-Abschnitt Website" %}
+
+{% secondcolumn %}
+
+{% image "./src/projects/david-mahler/ablauf.jpeg" "Therapieablauf" %}
+
+{% endrow %}

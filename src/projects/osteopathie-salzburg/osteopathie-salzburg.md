@@ -21,3 +21,13 @@ Für Osteopathie Salzburg wurde der bestehende Webauftritt grundlegend überarbe
 
 {% endrow %}
 
+
+{% startrow %}
+
+{% image "./src/projects/osteopathie-salzburg/home.jpeg" "Homepage der Website" %}
+
+{% secondcolumn %}
+
+{% image "./src/projects/osteopathie-salzburg/osteopathie.jpeg" "Osteopathie Abschnitt" %}
+
+{% endrow %}
