@@ -1,0 +1,79 @@
+section.imprint-hero {
+    --logo-animation-speed: .5s;
+    padding: var(--variable-padding-1rem);
+    max-width: 100%;
+}
+
+section.imprint-hero .content {
+    border-radius: var(--border-radius-sm);
+    padding: var(--variable-padding-3rem);
+    color: var(--color-gun-metal);
+    position: relative;
+    overflow: hidden;
+    max-width: 100%;
+    height: 100%;
+    width: 100%;
+}
+
+section.imprint-hero header {
+    font-size: clamp(.75rem, 3vw, 1.25rem);
+    justify-content: space-between;
+    position: relative;
+    display: flex;
+    height: 50px;
+    width: 100%;
+}
+
+section.imprint-hero .logo-wrapper {
+    display: flex;
+    height: 50px;
+}
+
+section.imprint-hero svg path {
+    stroke: var(--color-gun-metal);
+}
+
+section.imprint-hero .logo-wrapper svg {
+    transition: transform var(--logo-animation-speed);
+    height: 100%;
+}
+
+section.imprint-hero .logo-wrapper span {
+    transition: opacity var(--logo-animation-speed), width var(--logo-animation-speed);
+    padding: 15px 3px 0 3px;
+    max-width: min-content;
+    font-size: 1.25rem;
+    overflow-x: hidden;
+    opacity: 0;
+    width: 0;
+}
+
+section.imprint-hero .logo-wrapper:hover svg {
+    transform: scale(.75);
+}
+
+section.imprint-hero .logo-wrapper:hover span {
+    width: 100%;
+    opacity: 1;
+}
+
+section.imprint-hero a {
+    color: var(--color-gun-metal);
+    text-decoration: none;
+}
+
+section.imprint-hero .back-link {
+    transition: gap .3s;
+    align-items: center;
+    display: flex;
+    gap: .5rem;
+}
+
+section.imprint-hero .back-link svg {
+    height: clamp(.75rem, 3vw, 1.25rem);
+    width: clamp(.75rem, 3vw, 1.25rem);
+}
+
+section.imprint-hero a:hover {
+    gap: .75rem;
+}
