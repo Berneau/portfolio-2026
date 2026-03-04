@@ -18,6 +18,16 @@ section.project-hero .content {
     width: 100%;
 }
 
+section.project-hero .content::after {
+    background: linear-gradient(0deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 1));
+    position: absolute;
+    height: 250px;
+    width: 100%;
+    content: '';
+    left: 0;
+    top: 0;
+}
+
 section.project-hero img {
     object-position: center;
     position: absolute;
@@ -34,6 +44,7 @@ section.project-hero header {
     display: flex;
     height: 50px;
     width: 100%;
+    z-index: 1;
 }
 
 section.project-hero .logo-wrapper {
