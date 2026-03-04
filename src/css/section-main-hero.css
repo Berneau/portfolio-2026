@@ -4,6 +4,9 @@ section.main-hero {
     max-width: 100%;
     padding: 1rem;
     height: 100vh;
+    background-size: 150% 150%;
+    background-position: 50% 50%;
+    transition: background-position 0.2s ease-out;
 }
 
 section.main-hero .content {

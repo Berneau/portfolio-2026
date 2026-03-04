@@ -197,3 +197,58 @@ layout: base.njk
         </div>
     </div>
 </section>
+
+<script>
+const hero = document.querySelector("#hero");
+
+let targetX = 50;
+let currentX = 50;
+
+const strength = 50; // max movement percentage
+const lerpFactor = 0.5;
+
+function lerp(start, end, factor) {
+  return start + (end - start) * factor;
+}
+
+window.addEventListener("mousemove", (e) => {
+  const { innerWidth, innerHeight } = window;
+
+  const x = (e.clientX / innerWidth - 0.5) * 2;
+
+  targetX = 50 + x * strength;
+});
+
+function animate() {
+  currentX = lerp(currentX, targetX, lerpFactor);
+
+  hero.style.backgroundPositionX = `${currentX}%`;
+
+  requestAnimationFrame(animate);
+}
+
+animate();
+
+function initGyro() {
+  if (typeof DeviceOrientationEvent !== "undefined") {
+    window.addEventListener("deviceorientation", (event) => {
+      const gamma = event.gamma || 0; // left/right tilt
+      const beta = event.beta || 0;   // front/back tilt
+
+      targetX = 50 + (gamma / 45) * strength;
+      targetY = 50 + (beta / 45) * strength;
+    });
+  }
+}
+
+// iOS permission
+if (typeof DeviceOrientationEvent?.requestPermission === "function") {
+  DeviceOrientationEvent.requestPermission().then((response) => {
+    if (response === "granted") {
+      initGyro();
+    }
+  });
+} else {
+  initGyro();
+}
+</script>
