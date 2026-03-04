@@ -3,8 +3,8 @@ title: David Mahler - Relaunch mit nachhaltiger Basis
 slug: david-mahler
 layout: project.njk
 tags: projects
-nextLink: wortbox-app
-nextName: Legasthenie
+nextLink: stillzeit
+nextName: Freundlicher Auftritt für Stillberatung
 tech:
     - UI/UX
     - Wordpress

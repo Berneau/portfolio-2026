@@ -3,8 +3,8 @@ title: Wortbox - Legasthenie-Therapie klar präsentiert
 slug: wortbox-web
 layout: project.njk
 tags: projects
-nextLink: wortbox-app
-nextName: Legasthenie
+nextLink: david-mahler
+nextName: Relaunch mit nachhaltiger Basis
 tech:
     - UI/UX
     - Wordpress

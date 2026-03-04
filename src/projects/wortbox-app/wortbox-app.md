@@ -4,7 +4,7 @@ slug: wortbox-app
 layout: project.njk
 tags: projects
 nextLink: q-tax
-nextName: Buchhaltung leicht gemacht 
+nextName: EAR mit intelligenter Unterstützung 
 tech:
     - Vue.js
     - Desktop App

@@ -4,7 +4,7 @@ slug: krisenkompass
 layout: project.njk
 tags: projects
 nextLink: wortbox-app
-nextName: Legasthenie
+nextName: Interaktives Lesetraining
 tech:
     - UI/UX
     - Vue.js

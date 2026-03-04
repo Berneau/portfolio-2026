@@ -3,8 +3,8 @@ title: Q-Tax - EAR mit intelligenter Unterstützung
 slug: q-tax
 layout: project.njk
 tags: projects
-nextLink: stillzeit
-nextName: Stillberatung
+nextLink: wortbox-web
+nextName: Legasthenie-Therapie klar präsentiert
 tech:
     - UI/UX
     - Angular

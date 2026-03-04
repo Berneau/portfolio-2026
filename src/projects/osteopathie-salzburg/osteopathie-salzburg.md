@@ -3,8 +3,8 @@ title: Osteopathie Salzburg – Relaunch mit Fokus auf Übersichtlichkeit
 slug: osteopathie-salzburg
 layout: project.njk
 tags: projects
-nextLink: wortbox-app
-nextName: Legasthenie
+nextLink: krisenkompass
+nextName: Frühwarnsystem für Unternehmen
 tech:
     - UI/UX
     - Wordpress

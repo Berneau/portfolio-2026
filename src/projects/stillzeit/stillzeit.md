@@ -3,8 +3,8 @@ title: Stillzeit - Freundlicher Auftritt für Stillberatung
 slug: stillzeit
 layout: project.njk
 tags: projects
-nextLink: wortbox-app
-nextName: Legasthenie
+nextLink: osteopathie-salzburg
+nextName: Relaunch mit Fokus auf Übersichtlichkeit
 tech:
     - Logo-Design
     - Wordpress
