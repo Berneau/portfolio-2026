@@ -58,6 +58,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("./src/favicon.ico");
   eleventyConfig.addPassthroughCopy("./src/favicon.svg");
   eleventyConfig.addPassthroughCopy("./src/manifest.json");
+  eleventyConfig.addPassthroughCopy("./src/robots.txt");
+  eleventyConfig.addPassthroughCopy("./src/sitemap.xml");
 
   // Shortcodes for multi-column layout
   eleventyConfig.addShortcode('startrow', () => '<div class="row"><div class="column">');
