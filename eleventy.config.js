@@ -1,6 +1,5 @@
 import Image from "@11ty/eleventy-img";
 import CleanCSS from "clean-css";
-import path from "path";
 
 // transforms the images at build time and loads returns the html for the image
 const transformImage = async (options) => {
