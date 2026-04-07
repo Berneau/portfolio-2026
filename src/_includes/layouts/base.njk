@@ -42,59 +42,9 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="description"
         content="Hi, ich bin Bernhard, Web-Entwickler mit Leidenschaft aus Salzburg. Lass uns zusammen deine Ideen in maßgeschneiderte Websites verwandeln - individuell, kreativ und technisch auf dem neuesten Stand.">
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "Organization",
-            "@id": "https://bernhard-steger.dev/#organization",
-            "name": "Webentwicklung bernhard",
-            "url": "https://bernhard-steger.dev",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://bernhard-steger.dev/assets/images/logo.png"
-            },
-            "image": "https://bernhard-steger.dev/assets/images/portrait.png",
-            "description": "Ich erstelle langlebige Webseiten mit zeitlosem Design seit über 10 Jahren.",
-            "founder": {
-                "@type": "Person",
-                "name": "Bernhard Steger"
-            },
-            "foundingDate": "2016",
-            "email": "mailto:me@bernhard-steger.dev",
-            "telephone": "+4367762807880",
-            "sameAs": [
-                "https://github.com/Berneau",
-                "https://www.linkedin.com/in/bernhard-steger/"
-            ],
-            "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "Salzburg",
-                "addressCountry": "AT",
-                "postalCode": "5101",
-                "streetAddress": "Binderweg 6/2"
-            },
-            "areaServed": {
-                "@type": "Country",
-                "name": "Austria"
-            },
-            "knowsAbout": [
-                "Web Development",
-                "Frontend Development",
-                "Backend Development",
-                "Wordpress",
-                "SEO",
-                "Vue.js",
-                "Node.js"
-            ],
-            "makesOffer": {
-                "@type": "Offer",
-                "itemOffered": {
-                    "@type": "Service",
-                    "name": "Web Development Services"
-                }
-            }
-        }
-    </script>
+    {% if page.url == '/' %}
+        {% include "schemas/organization.njk" %}
+    {% endif %}
 </head>
 
 <body>
