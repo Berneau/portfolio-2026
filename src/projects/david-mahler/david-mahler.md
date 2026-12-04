@@ -3,8 +3,8 @@ title: David Mahler - Relaunch mit nachhaltiger Basis
 slug: david-mahler
 layout: project.njk
 tags: projects
-nextLink: stillzeit
-nextName: Freundlicher Auftritt für Stillberatung
+nextLink: haus-und-hof
+nextName: Relaunch mit Fokus auf Langlebigkeit
 tech:
     - UI/UX
     - Wordpress
